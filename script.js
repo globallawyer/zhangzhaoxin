@@ -18,14 +18,22 @@ const copyMessages = {
 
 const metaByLanguage = {
   zh: {
-    lang: "zh-CN", title: document.title, description: metaDescription.content,
-    ogTitle: ogTitle.content, ogDescription: ogDescription.content
+    lang: "zh-CN",
+    title: "张兆新律师 | 天册律师事务所 | 跨境争议、TRO、交易与合规",
+    description:
+      "张兆新律师，天册律师事务所合伙人，中国及美国加州执业律师，具备加州北区和中区联邦法院、伊利诺伊北区及纽约南区联邦法院出庭资格。聚焦跨境争议、TRO 应对、知识产权、交易与合规。",
+    ogTitle: "张兆新律师 | 跨境争议、TRO、交易与合规",
+    ogDescription:
+      "在跨境争议、TRO、知识产权、交易与合规事项中，提供更快判断、更强协同和更能落地的法律支持。"
   },
   en: {
-    lang: "en", title: "Zhaoxin Zhang | Shenzhen Attorney · California Bar #357667",
-    description: "Verify the California license of Zhaoxin Zhang and contact the Shenzhen office of T&C Law Firm about TRO litigation and U.S. trademarks.",
-    ogTitle: "Zhaoxin Zhang | Shenzhen Attorney · California Bar #357667",
-    ogDescription: "Shenzhen partner at T&C Law Firm, admitted in China and California."
+    lang: "en",
+    title: "Zhaoxin Zhang | T&C Law Firm | Cross-Border Disputes, TRO, Transactions & Compliance",
+    description:
+      "Zhaoxin Zhang is a partner at T&C Law Firm, admitted in China and California, with admission to the U.S. District Courts for the Northern and Central Districts of California, the Northern District of Illinois and the Southern District of New York.",
+    ogTitle: "Zhaoxin Zhang | Cross-Border Disputes, TRO, Transactions & Compliance",
+    ogDescription:
+      "Legal support for cross-border disputes, TRO response, IP, transactions and compliance with faster judgment, stronger coordination and practical execution."
   }
 };
 
