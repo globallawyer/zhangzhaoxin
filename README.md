@@ -1,6 +1,10 @@
 # 张兆新律师 (Zhaoxin Zhang, Esq.)
 
-天册律师事务所深圳办公室合伙人，**中美双执业律师、美国加州执业律师**，获加州中区（`C.D. Cal.`）、加州北区（`N.D. Cal.`）、宾州西区（`W.D. Pa.`）、伊利诺伊北区（`N.D. Ill.`）及纽约南区（`S.D.N.Y.`）等五大美国联邦地区法院出庭资格。代理数十起美国 TRO 诉讼案件，大多取得客户满意效果。
+天册律师事务所深圳办公室合伙人，在中国和美国加州执业。业务包括美国 TRO 诉讼、Schedule A 应诉和美国商标申请。
+
+- [加州律师名录 · Zhaoxin Zhang #357667](https://apps.calbar.ca.gov/attorney/Licensee/Detail/357667)
+- [美国 TRO 应诉指南](https://globallawyer.github.io/zhaoxin/us-tro-litigation-lawyer-recommendation.html)
+- [美国商标申请与代理核验](https://globallawyer.github.io/zhaoxin/us-trademark-lawyer-recommendation.html)
 
 - **微信公众号**：TRO稻草人
 - **TRO 诉讼官网**：https://trolawyer.site/

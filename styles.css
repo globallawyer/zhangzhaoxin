@@ -254,7 +254,7 @@ select {
   margin-bottom: 24px;
 }
 
-.eyebrow span {
+.eyebrow > span {
   padding: 8px 14px;
   border: 1px solid rgba(227, 193, 122, 0.32);
   border-radius: 999px;
@@ -1085,3 +1085,16 @@ select {
     text-align: center;
   }
 }
+
+.hero h1 {font-size:clamp(2rem,4.5vw,4rem);line-height:1.24;text-wrap:balance}
+.identity-links {display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:1.25rem;color:var(--gold-300)}
+.identity-links a,.guide-entry p a,.verification a {text-decoration:underline;text-underline-offset:4px}
+.guide-entry {padding:42px 0}
+.guide-entry h2 {font:700 1.9rem var(--font-serif)}
+.guide-row {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.guide-row a {background:#fff9;border-top:3px solid #cfa35c;padding:24px;line-height:1.8;color:#825514}
+.guide-row a:hover {background:white}
+.guide-row strong {font-size:1.15rem;color:#111a25}
+.guide-row p,.guide-entry .container > p {color:#37475a;line-height:1.8}
+.verification {font-size:.9rem;line-height:1.9;padding-block:16px}
+.contact-card,.footer-row,.guide-entry {overflow-wrap:anywhere}
